@@ -1,0 +1,28 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+network3_env/
+
+# Build / packaging outputs
+build/
+dist/
+*.exe
+
+# Runtime logs & generated folders
+logs.txt
+ttt_server_logs.txt
+ttt_client_logs.txt
+Server Storage/
+indirilenler/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
